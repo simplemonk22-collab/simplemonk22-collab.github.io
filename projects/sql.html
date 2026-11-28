@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Order data integrity | QA portfolio</title><link rel="stylesheet" href="../style.css"></head><body><main class="wrap detail"><a href="../index.html">← All projects</a><p class="eyebrow">PLANNED · PRACTICE PROJECT</p><h1>Order data integrity</h1><p>Objective: validate order data using a small synthetic SQLite database.</p><h2>Business rules</h2><p>Every order must reference a customer; quantities must be positive; recorded totals must match quantity × unit price.</p><h2>Example validation queries</h2><pre>SELECT o.id FROM orders o
+LEFT JOIN customers c ON o.customer_id = c.id
+WHERE c.id IS NULL;
+
+SELECT id FROM orders WHERE quantity &lt;= 0;
+
+SELECT id FROM orders
+WHERE ABS(total - quantity * unit_price) &gt; 0.01;</pre><p>Expected: no rows for valid data. Seed intentionally invalid rows to confirm each query detects them. Save the database, SQL scripts and actual output.</p><p>Execution: not started.</p></main></body></html>

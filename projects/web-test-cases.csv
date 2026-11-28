@@ -1,0 +1,7 @@
+ID,Scenario,Steps,Expected result,Actual result,Status,Evidence
+TC-001,Add item,Log in as standard_user; open inventory; add one product; open cart.,Selected product appears once; cart badge shows 1.,,Not run,
+TC-002,Remove item,Log in; add one product; open cart; remove it.,Product disappears; cart badge clears.,,Not run,
+TC-003,Invalid password,Enter standard_user and an incorrect password; select Login.,Login is rejected; error is displayed; inventory is not opened.,,Not run,
+TC-004,Logout,Log in; open menu; select Logout.,Login page appears; authenticated access ends.,,Not run,
+TC-005,Restricted access,"In a fresh signed-out session, navigate to /inventory.html.",Inventory is blocked; user is redirected or shown an access error.,,Not run,
+TC-006,Restricted access after logout,Log in; log out; navigate directly to /cart.html.,Cart is blocked; no authenticated content is accessible.,,Not run,

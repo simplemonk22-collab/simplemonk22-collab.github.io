@@ -1,0 +1,15 @@
+Defect ID:
+Title:
+Related test case:
+Environment / build:
+Preconditions:
+Steps to reproduce:
+1.
+2.
+Expected result:
+Actual result:
+Severity and rationale:
+Priority (proposed):
+Reproducibility:
+Evidence:
+Status:
